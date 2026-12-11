@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+.env
+# Node
+node_modules/
+dist/
+.vite/
+# Data
+backend/media/
+backend/staticfiles/
+chroma_data/
+*.log
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Dados persistidos pelo docker compose
+data/

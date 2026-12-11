@@ -1,0 +1,29 @@
+# Core
+Django==5.1.4
+djangorestframework==3.15.2
+djangorestframework-simplejwt==5.3.1
+django-cors-headers==4.6.0
+python-dotenv==1.0.1
+
+# Async / scheduling
+celery==5.4.0
+kombu==5.4.2  # fixado: versões novas exigem redis-py 6+
+redis==5.2.1
+django-celery-beat==2.7.0
+
+# AI / RAG
+agno==1.1.1
+openai==1.59.6
+chromadb==0.5.23
+
+# Editais ingestion / PDF
+httpx==0.28.1
+pypdf==5.1.0
+
+# Produção
+gunicorn==23.0.0
+psycopg[binary]==3.2.3
+whitenoise==6.8.2
+
+# Dev
+django-extensions==3.2.3
